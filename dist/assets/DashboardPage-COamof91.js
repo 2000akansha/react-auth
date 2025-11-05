@@ -1,0 +1,1 @@
+import{d as s,b as a,r as n}from"./index-BfsCzHbK.js";const c=()=>{const e=s(),t=a.get("accessToken");console.log("Token from dahsb:",t),n.useEffect(()=>{const o=t||localStorage.getItem("token");e(o?"/properties":"/login")},[e,t])};export{c as default};

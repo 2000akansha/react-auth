@@ -1,0 +1,1 @@
+import{a as r,b as e,j as t,N as i,O as c}from"./index-BfsCzHbK.js";const n=()=>{const s=r(a=>a.userDetailsSlice.details);return!e.get("accessToken")||!s?(e.remove("accessToken"),t.jsx(i,{to:"/index",replace:!0})):t.jsx(c,{})};export{n as default};

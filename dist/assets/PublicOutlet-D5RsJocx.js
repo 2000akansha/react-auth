@@ -1,0 +1,1 @@
+import{u,a as l,b as p,j as s,N as m,O as d}from"./index-BfsCzHbK.js";const k=()=>{const o=u(),a=l(n=>{var e,t;return(t=(e=n.userDetailsSlice)==null?void 0:e.details)==null?void 0:t.accessToken}),r=p.get("accessToken"),c=a||r,i=o.pathname.startsWith("/reset-password");return c&&!i?s.jsx(m,{to:"/home/my-properties",replace:!0}):s.jsx(d,{})};export{k as default};
